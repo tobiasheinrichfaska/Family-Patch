@@ -1,0 +1,42 @@
+{
+  "name": "family-patch",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Familien-App mit Patchwork-Haushalten: Aufgaben, Einkaufsliste, Essen; Daten nur auf den Geräten, Abgleich und Push über den Treffpunkt.",
+  "license": "AGPL-3.0-only",
+  "author": "Tobias Heinrich",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5178 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5178 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "docs:model": "node scripts/datenmodell.ts"
+  },
+  "dependencies": {
+    "device-sync": "github:tobiasheinrichfaska/device-sync#a93fe68ff58e51afe5ce1050829a64de27c74c8e",
+    "local-vault": "github:tobiasheinrichfaska/local-vault#v0.1.0",
+    "rad-navi": "github:tobiasheinrichfaska/rad-navi#v0.1.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.13",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "jsdom": "^31.0.1",
+    "prettier": "^3.9.10",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.12",
+    "vite-plugin-singlefile": "^2.3.3",
+    "vitest": "^4.1.12"
+  }
+}
