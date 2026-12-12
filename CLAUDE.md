@@ -71,6 +71,16 @@ the earlier history and the internal handover notes are in the private companion
 **Branches:** own branch → `test` → `main`; nothing else goes into `main`. Never name the author's private
 projects in this repo.
 
+## Division of work: cloud sessions and the PC (Tobias 2026-12-12)
+
+Edited in **cloud sessions (claude.ai/code)** via branches and pull requests on GitHub (check „Tests“ in
+`.github/workflows/tests.yml`; a cloud session may merge into `test` once it is green, `test` → `main` only on
+Tobias' instruction). The **PC** only does what the cloud cannot: hosting and upload at bunny (the release then
+needs `sw.js` as a second file, see `docs/sync-plan.md` § 9), tests on real devices (Safari storage, wheel
+gestures, iPhone push) and the app id `fam` at the Treffpunkt. Local sessions do not change code unless asked.
+Internal notes (handover, orders) live in the private companion `Family-Patch-privat` and are not needed for
+the code work.
+
 ## Key rules
 
 - Domain words are English in code; product text is German.
