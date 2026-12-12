@@ -1,7 +1,7 @@
 # CLAUDE.md — Family-Patch
 
 > Workspace-wide conventions (language, git, build, architecture, testing, collaboration):
-> [`c:\skripte\private\general stuff\CLAUDE.md`](../general%20stuff/CLAUDE.md)
+> [`c:\skripte\private\general stuff\CLAUDE.md`](../../private/general%20stuff/CLAUDE.md)
 
 ---
 
